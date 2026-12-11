@@ -1,7 +1,6 @@
 ---
 layout: post
-title: "Welcome to my blog"
+title: "Hello World"
 date: 2026-08-26
 ---
-# Hello World
-**Welcome to my blog** - this is where I share my journey exploring the A.I world especially Machine Learning, Deep Learning & Neural Network.
+**Welcome to my blog**. This is place where I share my journey exploring the A.I world especially Machine Learning, Deep Learning & Neural Network.
